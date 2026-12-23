@@ -1,5 +1,7 @@
 # math-toolkit
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 数学学习用的 AI 技能库与 Neovim 配置，配合 [math_wiki](https://github.com/Voimoth/math_wiki)（Obsidian 数学笔记）使用：
 wiki 放内容，本仓库放「怎么维护内容」和「怎么读内容」。
 
@@ -70,4 +72,8 @@ Neovim 配置单独放出来，是因为同一份 Markdown 在不同编辑器里
 
 ## 许可
 
-MIT，见 `LICENSE`。代码、脚本与配置按 MIT 授权；技能里整理的数学内容来自课程讲义与公开教材，其著作权归原作者，仅供学习。
+代码、脚本与配置按 **MITNC-1.0**（MIT + NO CLAUDE，见 `LICENSE`）授权：对所有人给 MIT 式许可，唯独排除 Anthropic, PBC 及其关联方与 Claude 系爬虫、训练/评测管线，并保留文本与数据挖掘权。注意这是 source-available 许可，不是 OSI 开源。
+
+技能里整理的数学内容来自课程讲义与公开教材，其著作权归原作者，仅供学习。
+
+许可全文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc)。

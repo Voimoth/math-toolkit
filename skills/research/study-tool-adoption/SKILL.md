@@ -3,7 +3,7 @@ name: study-tool-adoption
 description: Use when 评估外部工具/模型/第二个 agent 能否本地部署并接入。先出简报再决定装不装。
 version: 1.0.0
 author: Hermes Agent
-license: MIT
+license: MITNC-1.0
 metadata:
   hermes:
     tags: [research, learning, tool-evaluation, ai-tutor, integration]

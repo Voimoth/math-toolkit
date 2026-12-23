@@ -3,7 +3,7 @@ name: pdf-problem-search
 description: "在本地 PDF 数学资料库中定位定理/习题/题目的出处页。触发:用户说\"在哪本书/哪个PDF里有这个定理/题目\"/\"pdf-problem-search\"/要找本地资料中某数学结论的来源。"
 version: 1.0.0
 author: Hermes Agent (适配自 pika_math_learning_toolkit v1.12)
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:

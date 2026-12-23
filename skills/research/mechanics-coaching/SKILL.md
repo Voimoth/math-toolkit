@@ -4,7 +4,7 @@ description: "Use when 学/复习理论力学或做力学作业 hw：进度、�
 version: 1.1.0
 author: Hermes Agent
 created_by: agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:

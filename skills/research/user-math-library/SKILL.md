@@ -3,7 +3,7 @@ name: user-math-library
 description: "整理/归档用户的数学资料库 /mnt/e/书籍//。触发:用户要求整理书籍、归档新资料、合并外部分享包(pika等)、或询问某资料该放哪。核心规则:并入既有分类,禁止新建顶层文件夹。"
 version: 1.0.0
 author: Hermes Agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:

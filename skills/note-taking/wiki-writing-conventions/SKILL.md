@@ -4,7 +4,7 @@ description: "用户 wiki/Obsidian vault(/mnt/e/notes)的写作与维护约定:�
 version: 2.0.0
 author: Hermes Agent
 created_by: agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:

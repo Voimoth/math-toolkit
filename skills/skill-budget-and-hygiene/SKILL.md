@@ -4,7 +4,7 @@ description: 写或拆技能前先读:体量预算、分层、去重、时效、
 version: 1.0.0
 author: Hermes Agent
 created_by: agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux]
 metadata:
   hermes:

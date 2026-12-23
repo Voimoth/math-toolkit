@@ -3,7 +3,7 @@ name: bookdex
 description: Use when 要查「哪本书讲过 XX」——在 8000 本参考书目录里检索。
 version: 1.0.0
 author: Hermes Agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux]
 metadata:
   hermes:

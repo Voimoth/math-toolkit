@@ -3,7 +3,7 @@ name: math-physics-wiki
 description: "维护用户的中科大中法班数学与物理 wiki(/mnt/e/notes):把数学/物理答疑沉淀为对应课程概念页,维护课程索引、互链与 git 提交;Fourier 文献摄入是专题流程。触发:用户要求把问答整理进 wiki、精读傅里叶/调和分析材料、更新概念页或检查 vault 时。"
 version: 2.0.0
 author: Hermes Agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:

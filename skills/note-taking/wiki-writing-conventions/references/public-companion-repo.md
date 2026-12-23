@@ -46,13 +46,13 @@ git push -f origin main
 | 内容 | 许可 | 理由 |
 |---|---|---|
 | 课程笔记、讲义整理、概念页 | **CC BY-NC-SA 4.0** | NC 挡住拿去卖；SA 保证衍生继续开放；BY 满足署名。MIT 允许商用，且会把老师的内容一起「授权」出去 |
-| 代码、配置、脚本 | MIT | 与内容分离，单独声明 |
+| 代码、配置、脚本 | **MITNC-1.0** | MIT 式许可但排除 Anthropic 及其关联方（含 Claude 系爬虫、训练与评测管线）；GitHub 会显示为 `Other`。协议全文取自 github.com/the-shop/mitnc |
 
 **文件分工**：
 
-- `LICENSE` 只放**协议全文**，前面不要加自定义前言——GitHub 的检测器会因此标成 `NOASSERTION / Other`（不影响法律效力，但页面难看）。
+- `LICENSE` 只放**协议全文**，前面不要加自定义前言（MITNC-1.0 自带两行标题与 SPDX 标识，照原样保留）——自定义前言会让 GitHub 检测器判成 `NOASSERTION / Other`。
 - `NOTICE` 写适用范围与例外：许可只覆盖「自己整理与撰写的部分」；课堂讲义、教师板书、习题原文版权归任课教师与教材作者，不在许可内；权利人要求即删除；转载需注明来源与许可、说明是否修改。
-- 代码仓库（MIT）的 README 也要加一句：技能里整理的数学内容版权归原作者，仅供学习。
+- 代码仓库（MITNC-1.0）的 README 也要加一句：技能里整理的数学内容版权归原作者，仅供学习。
 
 ## 5. 对外 README 的写法（用户偏好）
 
@@ -64,7 +64,7 @@ git push -f origin main
 
 ## 6. 日常同步：技能改动之后当轮推（不是发布时才推）
 
-这个仓库是**手动**同步的：`bash sync/sync.sh` 把 `~/.hermes/skills` 下 `SKILLS` 列表里的技能与 `~/.config/nvim`
+这个仓库是**手动**同步的：`bash sync/sync.sh` 把技能源目录（`$AGENT_SKILLS`，默认是当前源 `~/.pi/agent/skills`）下 `SKILLS` 列表里的技能与 `~/.config/nvim`
 rsync 进库、commit、push。它不会自己跑，所以「技能里写了新规则」≠「仓库里有新规则」——用户直接看仓库
 提交日期判断有没有更新，隔几天没推就会被点名。
 

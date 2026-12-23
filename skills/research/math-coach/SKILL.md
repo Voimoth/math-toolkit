@@ -3,7 +3,7 @@ name: math-coach
 description: "讲数学物理、陪练证明、写解答、复习与课业预算、法语术语"
 version: 3.0.0
 author: Hermes Agent (整合自 math-tutoring/math-tutoring-zh/math-learning-coach + pika math-coach v1.12)
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:

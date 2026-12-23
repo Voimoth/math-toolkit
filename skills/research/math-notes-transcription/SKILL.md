@@ -3,7 +3,7 @@ name: math-notes-transcription
 description: "数学笔记转写与结构化整理:手写/扫描 PDF 转文字(视觉模型/Tesseract)、LaTeX 分隔符修复、拆分为概念页+wikilink 互链。触发:用户给出手写笔记/扫描版 PDF 要求整理成文字、笔记渲染不了($ 公式)、要求按概念拆分整理成 wiki/知识库结构。"
 version: 1.0.0
 author: Hermes Agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:

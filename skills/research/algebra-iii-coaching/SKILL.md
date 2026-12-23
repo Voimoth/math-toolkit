@@ -3,7 +3,7 @@ name: algebra-iii-coaching
 description: "学代数III时读:因果链地图、混淆点、讲义进度、教法与坑。"
 version: 1.0.0
 author: Hermes Agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 reviewed: 2026-10-27
 metadata:

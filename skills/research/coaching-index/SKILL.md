@@ -4,7 +4,7 @@ description: "Use when 开始某科辅导、问某科讲到哪、或要建内容
 version: 1.1.0
 author: Hermes Agent
 created_by: agent
-license: MIT
+license: MITNC-1.0
 platforms: [linux, macos, windows]
 metadata:
   hermes:
